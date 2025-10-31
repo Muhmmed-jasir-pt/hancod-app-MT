@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "114027633713",
+    "project_id": "hancod-task",
+    "storage_bucket": "hancod-task.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:114027633713:android:0bb8d29731bf39c934c910",
+        "android_client_info": {
+          "package_name": "com.example.hancod_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "114027633713-002kl4lljo6u9uog9rtmvkbr8kp8v0hm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.hancod_app",
+            "certificate_hash": "8c12980389f8cf963ebc8a7f8c711c3301442f40"
+          }
+        },
+        {
+          "client_id": "114027633713-o64va7n10lfnsog2615lb1olruajgh6c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_q1iUXVADPnvQW4dEEtOwCJH_9JKOpIA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "114027633713-o64va7n10lfnsog2615lb1olruajgh6c.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
